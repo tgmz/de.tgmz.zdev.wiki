@@ -1,3 +1,7 @@
+There are two ways of installing the z/OS Explorer Development Features:
+1. Extenting an existing z/OS Explorer installation
+2. Installing the feature as a standalone product. For this you will to make some adjustments, depending on your environment (operating system, system architecture) and build it from scratch.
+ 
 # Extend z/OS Explorer
 * Download and install [z/OS Explorer](https://www.ibm.com/docs/en/explorer-for-zos/3.3?topic=documentation-zos-explorer)
 * Open z/OS Explorer and click "Help -> Install new Software ..."
