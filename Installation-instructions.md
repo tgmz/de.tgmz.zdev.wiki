@@ -11,7 +11,7 @@ There are two ways of installing the z/OS Explorer Development Features:
 ![image](https://github.com/tgmz/de.tgmz.zdev/assets/6095745/937dcf93-5964-4768-a101-b5f0593d282f)
 
 * Accept the license agreements (Eclipse Public License EPL 2.0)
-* The plugins aren't signend (yet) so please choose to trust them.
+* Accept my self-signed certificate.
 * Restart z/OS Explorer
 
 # Install standalone
