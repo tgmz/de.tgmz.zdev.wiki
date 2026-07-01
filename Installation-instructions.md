@@ -25,4 +25,4 @@ There are two ways of installing the z/OS Explorer Development Features:
 * Open the high level `pom.xml` and locate the `properties` section
 * The values for `platform.environment.os/ws/arch` default to Windows. Values for Linux and MacOS are provided as comments, so adjust them to your environment.
 * Run `mvn verify -Pmaterialize -Djcs.skip=true -DskipTests=true`
-* Unzip de.tgmz.zdev/de.tgmz.zdev.product/target/products/'your environment' to your program directory and run `zDev`
+* Unzip de.tgmz.zdev/de.tgmz.zdev.product/target/products/'your environment' to your program directory and run the `zDev` executable
