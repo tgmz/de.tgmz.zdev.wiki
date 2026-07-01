@@ -3,7 +3,7 @@ There are two ways of installing the z/OS Explorer Development Features:
 2. Installing the feature as a standalone product. For this you will to make some adjustments, depending on your environment (operating system, system architecture) and build it from scratch.
  
 # Extend z/OS Explorer
-* Download and install [z/OS Explorer 3.3+](https://www.ibm.com/docs/en/explorer-for-zos/3.3?topic=documentation-zos-explorer)
+* Download and install [z/OS Explorer 3.4+](https://www.ibm.com/docs/en/explorer-for-zos/3.4?topic=documentation-zos-explorer)
 * Open z/OS Explorer and click "Help -> Install new Software ..."
 * In "Work with:" type "https://tgmz.github.io/de.tgmz.aqua/" and hit Enter
 * Choose "z/Dev" (version may vary)
@@ -17,7 +17,7 @@ There are two ways of installing the z/OS Explorer Development Features:
 # Install standalone
 ## Prereq
 * Git
-* JDK 17 (necessary for the tycho build, the plugins only need JDK 11)
+* JDK 17
 * Apache Maven 3.6+
 
 ## Build it
