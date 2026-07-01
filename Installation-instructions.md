@@ -22,7 +22,7 @@ There are two ways of installing the z/OS Explorer Development Features:
 
 ## Build it
 * Clone the `de.tgmz.zdev` repository
-* Open the high level `pom.xml` and locate the `org.eclipse.tycho:target-platform-configuration` plugin
-* The `configuration` section defaults to Windows, *nix and MacOS are commented out, so adjust it to your environment.
+* Open the high level `pom.xml` and locate the `properties` section
+* The values for `platform.environment.os/ws/arch` default to Windows. Values for Linux and MacOS are provided as comments, so adjust it to your environment.
 * Run `mvn verify -Pmaterialize -Djcs.skip=true -DskipTests=true`
 * Unzip de.tgmz.zdev/de.tgmz.zdev.product/target/products/'your environment'
